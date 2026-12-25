@@ -1,8 +1,15 @@
-"""One star: the planner's first entry is the planner."""
+"""One star: the planner's first entry is the planner.
+
+A one-line review of the writer's own 2026: the save-money resolution
+is broken by the very planner bought to keep it, and the planner's
+first ledger entry records its own $40 cost.
+"""
 
 import os
 from pathlib import Path
 
+# The turn: buying the planner breaks the resolution, and its first
+# entry documenting that break is the punchline, in one breath.
 LINE = (
     "One star: my 2026 resolution was 'save money' — I bought a $40 "
     "planner, and its first entry was 'planner: $40.'"
